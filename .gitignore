@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+build/
+dist/
+last_folder.txt
+SumatraPDF-settings.txt
